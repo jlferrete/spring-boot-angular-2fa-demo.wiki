@@ -2,6 +2,9 @@
 
 ![Logo docker](https://imgur.com/HLu8cC8.png)
 
+
+
+
 ## Índice de contenidos
 1. [¿Qué es Docker? ¿Para qué se utiliza?](#id1)
 2. [¿Por qué Docker y por qué CI/CD?](#id2)
@@ -12,7 +15,7 @@
 7. [Volúmenes](#id7)
 8. [Docker-run](#id8)
 9. [Comandos](#id9)
-10.[Docker-Compose](#id10)
+10. [Docker-Compose](#id10)
 
 ## ¿Qué es Docker? ¿Para qué se utiliza?<a name="id1"></a>
 >Docker es una plataforma de **contenedores** para ejecutar aplicaciones de forma aislada y eficiente.
@@ -105,7 +108,7 @@ docker logs <id o nombre del contenedor>
 docker exec –it <id o nombre del contenedor> comando
 ```
  
-##Docker-compose<a name="id10"></a>
+## Docker-compose<a name="id10"></a>
 
 Es una herramienta para definir y ejecutar aplicaciones Docker multicontenedor que permite simplificar el uso de Docker a partir de archivos YAML, de está forma es mas sencillo crear contendores que se relacionen entre sí, conectarlos, habilitar puertos, volumenes, etc.
 
