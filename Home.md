@@ -1,7 +1,9 @@
+# Píldora de Docker
 > Breves nociones sobre Docker y cómo podemos utilizarlo.
 
 ![Logo docker](https://imgur.com/HLu8cC8.png)
 
+[Documentación oficial](https://docs.docker.com/)
 
 
 
