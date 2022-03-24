@@ -1,5 +1,6 @@
-# Píldora de Docker
 > Breves nociones sobre Docker y cómo podemos utilizarlo.
+
+![Logo docker](https://imgur.com/HLu8cC8.png)
 
 ## Índice de contenidos
 1. [¿Qué es Docker? ¿Para qué se utiliza?](#id1)
@@ -9,6 +10,9 @@
 5. [Imágenes de Docker](#id5)
 6. [DockerFiles](#id6)
 7. [Volúmenes](#id7)
+8. [Docker-run](#id8)
+9. [Comandos](#id9)
+10.[Docker-Compose](#id10)
 
 ## ¿Qué es Docker? ¿Para qué se utiliza?<a name="id1"></a>
 >Docker es una plataforma de **contenedores** para ejecutar aplicaciones de forma aislada y eficiente.
@@ -43,15 +47,15 @@ Docker es una herramienta que facilita a desarrolladores, testers, administrador
 * Los contenedores son más ligeros que las máquinas virtuales, se reduce el número de máquinas necesarias para tener un entorno.
 * Y lo que es mejor, Docker es open source.
 
-## Imágenes de Docker
+## Imágenes de Docker<a name="id5"></a>
 
 Las imágenes de Docker son esencialmente una instantánea de un contenedor. Las imágenes se crean con el comando build, que crean un contenedor cuando se inicia con run. Una vez creada una imagen, se pueden almacenar en el [Hub Docker](https://hub.docker.com/). 
 
-## DockerFiles
+## DockerFiles<a name="id6"></a>
 
 Un Dockerfile es un archivo de texto plano que contiene una serie de instrucciones necesarias para crear una imagen.
 
-## Volúmenes
+## Volúmenes<a name="id7"></a>
 
 Es la manera predefinida para almacenar los ficheros establecidos de un contenedor, usará el espacio de nuestro equipo.
 
@@ -61,4 +65,53 @@ Ventajas de usar volúmenes:
 3. Simplifica el backup de esos archivos
 
 ![Volumenes en Docker](https://imgur.com/NJ8XELp.jpg)
+
+## Docker-run<a name="id8"></a>
+
+Comando que sirve para levantar un contenedor. Podemos hacerlo muy sencillo o complicarlo todo lo que queramos. Se le pueden añadir infinidad de parámetros y configuraciones.
+
+## Comandos<a name="id9"></a>
+
+**Listar los contenedores que están en funcionamiento**
+```
+docker ps
+```
+**Listar TODOS los contenedores(Parados y en funcionamiento)**
+```
+docker ps -a
+```
+**Ver información de un contenedor**
+```
+docker inspect <id o nombre del contenedor>
+```
+**Parar un contenedor**
+```
+docker stop <id o nombre del contenedor>
+```
+**Poner en marcha un contenedor**
+```
+docker start <id o nombre del contenedor>
+```
+**Reiniciciar un contenedor**
+```
+docker restart <id o nombre del contenedor>
+```
+**Ver los logs de un contenedor**
+```
+docker logs <id o nombre del contenedor>
+```
+**Ejecutar un contenedor de forma interactiva con Shell**
+```
+docker exec –it <id o nombre del contenedor> comando
+```
  
+##Docker-compose<a name="id10"></a>
+
+Es una herramienta para definir y ejecutar aplicaciones Docker multicontenedor que permite simplificar el uso de Docker a partir de archivos YAML, de está forma es mas sencillo crear contendores que se relacionen entre sí, conectarlos, habilitar puertos, volumenes, etc.
+
+Nuestro repositorio está montado para ser ejecutado mediante Docker-compose:
+```
+docker-compose up -d
+```
+
+
