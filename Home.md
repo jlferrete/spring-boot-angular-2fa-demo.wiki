@@ -6,7 +6,6 @@
 [Documentación oficial](https://docs.docker.com/)
 
 
-
 ## Índice de contenidos
 1. [¿Qué es Docker? ¿Para qué se utiliza?](#id1)
 2. [¿Por qué Docker y por qué CI/CD?](#id2)
@@ -18,6 +17,7 @@
 8. [Docker-run](#id8)
 9. [Comandos](#id9)
 10. [Docker-Compose](#id10)
+11. [Anexos y aclaraciones sobre la píldora](#id11)
 
 ## ¿Qué es Docker? ¿Para qué se utiliza?<a name="id1"></a>
 >Docker es una plataforma de **contenedores** para ejecutar aplicaciones de forma aislada y eficiente.
@@ -118,5 +118,22 @@ Nuestro repositorio está montado para ser ejecutado mediante Docker-compose:
 ```
 docker-compose up -d
 ```
+
+## Anexos y aclaraciones sobre la píldora<a name="id11"></a>
+
+Tras impartir la píldora, dejo algunos enlaces y amplío la información sobre las preguntas que realizaron los asistentes.
+
+### Ficheros YAML
+
+YAML fue propuesto por Clark Evans en 2001 y al comienzo de su desarrollo significó "Yet Another Markup Language", esto para distinguir su propósito centrado en los datos en lugar de documentos marcados. Esto significa que YAML no propone etiquetas y etiquetas, solo formato e identificadores mínimos, centrándose realmente en los datos. Podría decirse que es una ampliación o extensión de los ficheros .properties
+
+### Generador de textos para la consola de Spring Boot
+
+Si queréis ponerle letras en plan ‘ascii’, hay webs como esta: [http://patorjk.com/software/taag/](http://patorjk.com/software/taag/)
+
+
+
+
+
 
 
