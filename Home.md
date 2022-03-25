@@ -131,7 +131,9 @@ YAML fue propuesto por Clark Evans en 2001 y al comienzo de su desarrollo signif
 
 Si queréis ponerle letras en plan ‘ascii’, hay webs como esta: [http://patorjk.com/software/taag/](http://patorjk.com/software/taag/)
 
+### Enlace a Kahoot
 
+Como actividad de repaso de los contenidos, los asistentes compitieron de forma amistosa en este [Kahoot](https://create.kahoot.it/share/pildora-de-docker/153a560a-6bc0-46c4-9441-423bc2e16b22), creado específicamente para la ocasión.
 
 
 
